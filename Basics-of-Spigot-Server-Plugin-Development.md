@@ -1,16 +1,20 @@
-Note: This is not an exhaustive guide, but rather a quick collection of some of the things I think are most important with regards to this plugin.
+Note: This is not an exhaustive guide, only a small collection of things I think are most relevant to this project's development.
+
 # Resources
-[https://hub.spigotmc.org/javadocs/spigot/overview-summary.html](Spigot JavaDocs)
-[https://bukkit.org/threads/common-mistakes.100544/](Common Mistakes)
+* [Spigot JavaDocs](https://hub.spigotmc.org/javadocs/spigot/overview-summary.html)
+* [Common Mistakes](https://bukkit.org/threads/common-mistakes.100544/)
 
 ## Event Based
 - Plugins use EventListeners to interface with in-game player/entity/world actions
 
 ## Main Thread
-- As noted in [https://bukkit.org/threads/common-mistakes.100544/](Common Mistakes), you should not execute non-threadsafe methods in non-main threads. This creates real limitations for what is reasonably possible in Minecraft. Creativity is required to distribute the load of expensive tasks so the server performance does not tank. 
+- As noted in [Common Mistakes](https://bukkit.org/threads/common-mistakes.100544/), you should not execute non-threadsafe methods in non-main threads. 
+- This creates real limitations for what is reasonably possible in Minecraft. Creativity is required to distribute the load of expensive tasks so the server performance does not tank. 
 
 ## Performance
-- Server performance is mission critical. The server main thread must not be blocked for a long period of time. Performance is measured by Ticks Per Second (TPS). There should be 20 ticks for every 1 second. Whenever the TPS dips below 20, the players will notice server lag and complain. 
+- Server performance is mission critical. The server main thread must not be blocked for a long period of time. 
+- Performance is measured by Ticks Per Second (TPS). There should be 20 ticks for every 1 second. 
+- Whenever the TPS dips below 20, the players will notice server lag and complain. 
 
 ## Important Classes
 - [World](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/World.html)
