@@ -12,9 +12,12 @@ Support for hMod was discontinued around 2010, and the need for a new API which 
 
 ![](http://i.imgur.com/y3XdM.png)
 
-The core development team for Bukkit had [close working relationships with Mojang](https://bukkit.org/threads/bukkit-visits-mojang.51035/). 
+The core development team for Bukkit had [close working relationships with Mojang](https://bukkit.org/threads/bukkit-visits-mojang.51035/). By Febuary 2012, Bukkit had announced they were joining hangs with Mojang to officially support the modding API. 
 
-By Febuary 2012, Bukkit had announced they were joining hangs with Mojang to officially support the modding API. The last known release of the Bukkit API was made in May 2014 for Minecraft 1.7.9 servers. 
+### Licensing Issues
+A copyright dispute cropped up in 2014 when a [major contributor to the Bukkit project](https://bukkit.org/members/wolvereness.90562905/) wanted to enforce his copyright. Finally the volunteer development team was dwindled to the point where they could no longer provide new releases. [Licensing issues remain a issue](https://bukkit.org/threads/bukkit-is-not-dead.313058/page-3#post-2925724) to this day, due to the original license chosen by Notch. 
+
+The last known release of the Bukkit API was made in May 2014 for Minecraft 1.7.9 servers. 
 
 ![](https://static.spigotmc.org/img/spigot.png)
 ### Spigot
