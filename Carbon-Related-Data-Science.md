@@ -16,6 +16,7 @@ Minecraft, unlike the real world, knows ahead of time the overall coal reserves 
 
 ### Minecraft Ore Height Distribution
 <img src="https://i.redd.it/2ssghnxylezz.png" height="350"/>
+[Source](https://www.reddit.com/r/Minecraft/comments/7els5o/minecraft_1122_ore_distribution/)
 
 **How can we use this information to fine tune our models?** 
 
