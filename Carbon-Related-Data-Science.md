@@ -29,8 +29,13 @@ Per the [Minecraft Wiki](https://minecraft.gamepedia.com/Tree#Growth_and_charact
 
 > All trees in the active chunk radius around the player make attempts to grow at random intervals. For any given tree this can work out to about 3 growth attempts per minute. When a tree attempts to grow, it first checks that it has enough light, then randomly chooses which variant of that species of tree to become; for example, an oak sapling will choose to grow as either a small or large oak tree.
 
-# But what about items and decoration made from trees?
-This is considered to be sequestered carbon. Unless players throw the wood materials into lava or fire, then it should not impact the atmospheric carbon dioxide.
+### What about [bonemeal](https://minecraft.gamepedia.com/Bone_Meal#Fertilizer)?
+Configurable options regarding [bonemeal](https://minecraft.gamepedia.com/Bone_Meal#Fertilizer). It can be eliminated as a fertilizer for saplings, or have it's successful fertilization rate slashed to balance gameplay.
+
+## What about items and decoration made from wood? wood fired furnaces?
+Items and decoration are considered to be sequestered carbon. Unless players throw the wood materials into lava or fire, then it should not impact the atmospheric carbon dioxide.
+
+Furnaces fired with wood or wood based items **are tracked** and have a carbon emission defined in our [model](https://github.com/nsporillo/GlobalWarming/blob/master/src/main/resources/models/contributionModel.json).
 
 ### Conservation of Mass
 Minecraft basically ignores this, so we will have to consider the implications of our model. Players can store 54 stacks of 64 wood in a 2x1 chest (also made of wood) nearly endlessly. We don't want that to be the only option, but we certainly dont want the model to aggressively induce a sense of helplessness (regardless of how real life is).
