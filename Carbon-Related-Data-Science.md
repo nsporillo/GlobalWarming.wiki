@@ -10,7 +10,7 @@ For instance, tracking coal consumption will be trivial since we're storing all 
 Similarly, we might want to track coal production too. This is also trivial.
 
 ### Reserves
-Minecraft, unlike the real world, knows ahead of time the overall coal reserves in the explored world. Suppose the server administrator sets a world border and all of the chunks are explored, then we can analyze every chunk to determine the total number of coal blocks. [However, 1 block of coal does not equal 1 piece of coal in Minecraft](https://minecraft.gamepedia.com/Enchanting#Fortune). So, like the real world, there is some fuzziness in our data.
+Minecraft, unlike the real world, knows ahead of time the overall coal reserves in the explored world. Suppose the server administrator sets a world border and all of the chunks are explored, then we can analyze every chunk to determine the total number of coal blocks. [However, 1 block of coal ore does not equal 1 piece of coal in Minecraft](https://minecraft.gamepedia.com/Enchanting#Fortune). So, like the real world, there is some fuzziness in our data.
 
 <img src="https://i.imgur.com/QCI9W02.png" height="350"/>
 
