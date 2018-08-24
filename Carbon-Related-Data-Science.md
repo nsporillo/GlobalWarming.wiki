@@ -19,15 +19,17 @@ Minecraft, unlike the real world, knows ahead of time the overall coal reserves 
 
 [Source](https://www.reddit.com/r/Minecraft/comments/7els5o/minecraft_1122_ore_distribution/)
 
-**How can we use this information to fine tune our models?** 
+**How can we use this information to fine tune our [models](https://github.com/nsporillo/GlobalWarming/tree/master/src/main/resources/models)?** 
 
 Suppose there is an arbitrary world border set for the map, we can detect this world border programmatically. Now we can estimate the exploitable world's fossil fuel reserves. Furthermore, we can apply this same logic to estimate the total available land that can be used to offset coal consumption via tree planting. 
 
-Since players can currently plant a sapling, wait for it to grow naturally, and then cut the tree back down. We can design our model to assume that if in a small world with lots of consumption, there ought to be a fair bit of tree farming.
+Since players can plant a sapling, wait for it to grow naturally, and then cut the tree back down. We can design our model to assume that if in a small world with lots of consumption, there ought to be a fair bit of tree farming. **An important note** is that we calculate the carbon reduction from tree growth in a non-conventional way. Instead of tracking the life of the tree (an expensive task) we calculate the carbon reduction based on the total size of the tree which grew and subtract the reduction **immediately**.
 
 Per the [Minecraft Wiki](https://minecraft.gamepedia.com/Tree#Growth_and_characteristics):
 
 > All trees in the active chunk radius around the player make attempts to grow at random intervals. For any given tree this can work out to about 3 growth attempts per minute. When a tree attempts to grow, it first checks that it has enough light, then randomly chooses which variant of that species of tree to become; for example, an oak sapling will choose to grow as either a small or large oak tree.
+
+It's a reasonable trade-off between realism, performance, and fun. Players dont want to wait years for the effects of their behavior to be realized in-game.
 
 ### What about [bonemeal](https://minecraft.gamepedia.com/Bone_Meal#Fertilizer)?
 Configurable options regarding [bonemeal](https://minecraft.gamepedia.com/Bone_Meal#Fertilizer). It can be eliminated as a fertilizer for saplings, or have it's successful fertilization rate slashed to balance gameplay.
