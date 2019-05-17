@@ -1,5 +1,3 @@
-NOTE: Project still in active development, in-game functionality may not be complete.
-
 # Project Setup for Development
 Requirements: 
 * Java 1.8+
