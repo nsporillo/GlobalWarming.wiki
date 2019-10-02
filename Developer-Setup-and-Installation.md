@@ -4,7 +4,6 @@ Requirements:
 * [Project Lombok](https://projectlombok.org/download)
 * [Maven](https://maven.apache.org/)
 * Git
-* MySQL server (only needed for testing)
 
 Development setup:
 1. Clone repository using Git
